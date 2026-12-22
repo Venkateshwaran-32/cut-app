@@ -1,13 +1,23 @@
-.env*
-.vercel
-node_modules
-logs
-*.log
-*.bak*
+# Credentials
+.env
+
+# Eval inputs and raw outputs stay local
+eval/cache/
+eval/data/
+eval/results/*/per_plate.jsonl
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# macOS
 .DS_Store
-__pycache__
-*.mp4
-*.mov
-*.wav
-worker.lock
-state.json
+.vercel
+
+.env.*
+!.env.example
+node_modules/
+.vercel/

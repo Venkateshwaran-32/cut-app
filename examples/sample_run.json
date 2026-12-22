@@ -1,0 +1,11 @@
+{
+  "note": "Illustrative sample: this shows the output format only. It is not a real model call. Live Qwen runs are pending QwenCloud account verification.",
+  "photo": "a packaged snack, label says 230 kcal (illustrative)",
+  "truth": 230,
+  "mode": "example",
+  "results": [
+    {"model": "qwen4-max (illustrative)", "ok": true, "measured": false, "low": 190, "kcal": 240, "high": 300, "confidence": "medium", "cost_usd": null, "total_s": "n/a"},
+    {"model": "qwen3.7-plus (illustrative)", "ok": true, "measured": false, "low": 160, "kcal": 210, "high": 270, "confidence": "medium", "cost_usd": null, "total_s": "n/a"},
+    {"model": "qwen3.8-flash (illustrative)", "ok": true, "measured": false, "low": 250, "kcal": 320, "high": 400, "confidence": "low", "cost_usd": null, "total_s": "n/a"}
+  ]
+}

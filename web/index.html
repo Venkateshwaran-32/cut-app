@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f3e8" />
+    <link rel="manifest" href="/web/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/web/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="CUT" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>CUT</title>
+    <link rel="stylesheet" href="/web/app.css" />
+    <script defer src="/web/watch.js"></script>
+    <script defer src="/web/app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#today">CUT<span></span></a><span class="tag">daily</span>
+      <div class="pills" id="pills"></div>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#today" data-route="today"><b>◷</b>Today</a>
+      <a href="#gym" data-route="gym"><b>⌁</b>Gym</a>
+      <button class="camera" id="cameraButton" data-action="camera" aria-label="Add a photo">
+        <span>●</span><small>Food</small>
+      </button>
+      <a href="#proof" data-route="proof"><b>◉</b>Proof</a>
+      <a href="#more" data-route="more"><b>⋯</b>More</a>
+    </nav>
+    <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden />
+    <input type="file" id="libraryInput" accept="image/*" hidden />
+    <div id="overlayRoot"></div>
+  </body>
+</html>
