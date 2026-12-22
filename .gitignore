@@ -1,0 +1,13 @@
+.env*
+.vercel
+node_modules
+logs
+*.log
+*.bak*
+.DS_Store
+__pycache__
+*.mp4
+*.mov
+*.wav
+worker.lock
+state.json
